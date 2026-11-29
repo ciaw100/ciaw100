@@ -1,5 +1,27 @@
-.gonna remade this in future
+<div align="center"> <img src="https://i.pinimg.com/1200x/19/56/cf/1956cf5b220fb8645bb9bfed7fab8f4e.jpg" alt="worf" width= "500" height="300">
 
+<em><h3>✧ for human , grossly underqualified
 
-<br><h5><em>.now playing -- hymn for a scarecrow - tally hall</em></h5></p>
-<p><img src="https://static.wikia.nocookie.net/undertale/images/a/ae/Kris_overworld_Dark_World.png/revision/latest?cb=20260419082737&format=original&path-prefix=ru"> <img src="https://static.wikia.nocookie.net/undertale/images/a/a9/Ralsei_battle_shocked.png/revision/latest?cb=20211001091219&format=original&path-prefix=ru"> <img src="https://static.wikia.nocookie.net/undertale/images/9/9c/Berdly_battle_hurt.png/revision/latest?cb=20211002200744&path-prefix=ru"> <img src="https://static.wikia.nocookie.net/undertale/images/4/4d/Susie_overworld_stunned.png/revision/latest?cb=20220919143328&path-prefix=ru"> <img src="https://static.wikia.nocookie.net/undertale/images/9/9c/Noelle_battle_scared.png/revision/latest?cb=20211003053431&format=original&path-prefix=ru"> </p>
+✧ for canine , grossly overqualified</h3></em>
+<hr>
+<pre>
+
+.hii!! im ciaw, but you can also call me waffles or susie. this is my pony town profile for shits and giggles 
+
+.always c+h+k unless said otherwise in name!! also always w2i, i am afk/offtab most of the time
+
+.sign ata!!! raaahhhh!!!!!
+
+.do not copy my skins!!! you still can take inspo, i will be very happy with that
+
+.im minor, so PLEASE dont be weird near me
+
+<mark>DNI :: <a href="https://dni-criteria.carrd.co/">BASE</a>, PRO/DARKSHIPPERS AND THEIR SUPPORTERS </mark></pre>
+<hr>
+<h3><em>
+  
+✧ i don ' t blend in at petsmart
+
+✧ and that truth remains for the walmart
+</h3></em>
+<img src="https://i.pinimg.com/1200x/b2/54/95/b25495eb7f6192b58e20294913254e4d.jpg" alt="worf" width= "500" height="300">
