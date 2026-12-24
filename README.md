@@ -11,8 +11,7 @@ https://catpetterzcentral.neocities.org/-->
 <hr>
 <pre>
 
-<img src="https://64.media.tumblr.com/639ef57d58485c2eefb574d5b5fb95d1/3d307f0dc13da031-32/s250x400/e10d150ca6629c106752ecb841c5fc28fea12d35.pnj" alt="expie" width="350" height="50">
-
+<img src="https://64.media.tumblr.com/639ef57d58485c2eefb574d5b5fb95d1/3d307f0dc13da031-32/s250x400/e10d150ca6629c106752ecb841c5fc28fea12d35.pnj" alt="expie" width="350" height="50"><p></p>
 .hii!! im ciaw, but you can also call me waffles or susie. this is my pony town profile for shits and giggles 
 
 .always c+h+k unless said otherwise in name!! also always w2i, i am afk/offtab most of the time
