@@ -1,4 +1,4 @@
-<!-- puppylawrie SUCKS!!!!!!!! --> 
+<!-- puppylawrie SUCKS!!!!!!!! oh and btw i took all the code from my friends and from this website https://gist.github.com/dmitry-osin/4d50ec8316fb33552e9283f78a7162bb its on russian so you will have to use translator srry --> 
 
 <div align="center"> <img src="https://i.pinimg.com/1200x/19/56/cf/1956cf5b220fb8645bb9bfed7fab8f4e.jpg" alt="worf" width= "500" height="300">
 
@@ -18,7 +18,12 @@
 
 .im minor, so PLEASE dont be weird near me
 
-<mark>DNI :: <a href="https://dni-criteria.carrd.co/">BASE</a>, PRO/DARKSHIPPERS AND THEIR SUPPORTERS </mark></pre>
+<mark>DNI :: <a href="https://dni-criteria.carrd.co/">BASE</a>, PRO/DARKSHIPPERS AND THEIR SUPPORTERS </mark>
+
+<details>
+    <summary> stamps collection ✧ </summary>
+    <p>im gonna type it soon bro</p>
+</details></pre>
 <hr>
 <h3><em>
   
