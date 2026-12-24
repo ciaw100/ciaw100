@@ -27,7 +27,7 @@ https://catpetterzcentral.neocities.org/-->
 
 <details>
 <summary> stamps collection ✧ </summary>
-<p><img src="https://64.media.tumblr.com/0c8195bc1ddc57e217f7a6d3bb57c5d0/3d307f0dc13da031-5f/s100x200/b3a2c47867682d0275dfa58468f26edbd8845924.pnj" alt="cu stamp"<p> <img src="https://64.media.tumblr.com/70825b4f602d85c76ae21eb4555b8909/3d307f0dc13da031-8e/s100x200/f9befae667fa242a98d4b0eec7b9c857a4f92bb8.pnj" alt="cu stamp1"<p> <img src="https://64.media.tumblr.com/447b7d6eaf8d401864b5b44b2a775f5f/3d307f0dc13da031-9b/s100x200/0cf2aed760201a802d69e299a0b2041d9738c86b.pnj" alt="cu stamp2"> <a href="https://imgbb.com/"><img src="https://i.ibb.co/Qv6bshfB/friendstamp.gif" alt="friendstamp" border="0"></a></a>
+<p><img src="https://64.media.tumblr.com/0c8195bc1ddc57e217f7a6d3bb57c5d0/3d307f0dc13da031-5f/s100x200/b3a2c47867682d0275dfa58468f26edbd8845924.pnj" alt="cu stamp"<p> <img src="https://64.media.tumblr.com/70825b4f602d85c76ae21eb4555b8909/3d307f0dc13da031-8e/s100x200/f9befae667fa242a98d4b0eec7b9c857a4f92bb8.pnj" alt="cu stamp1"<p> <img src="https://64.media.tumblr.com/447b7d6eaf8d401864b5b44b2a775f5f/3d307f0dc13da031-9b/s100x200/0cf2aed760201a802d69e299a0b2041d9738c86b.pnj" alt="cu stamp2"> <a href="https://imgbb.com/"><img src="https://catpetterzcentral.neocities.org/graphics/friendstamp.gif" alt="friendstamp" border="0"></a></a>
 </a>
 </p></details>
     <img src="https://64.media.tumblr.com/c30a62440c28ecde82b74b2074058766/3d307f0dc13da031-2b/s250x400/526e7b02794a4e5cb033b9bdae4398d30a49b30e.pnj" alt="milky" width="350" height="50">
